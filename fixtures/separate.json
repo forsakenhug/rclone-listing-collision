@@ -1,0 +1,5 @@
+[
+  {"Path":"photos/a","IsDir":false},
+  {"Path":"archive/a","IsDir":true},
+  {"Path":"photos/a","IsDir":false}
+]
